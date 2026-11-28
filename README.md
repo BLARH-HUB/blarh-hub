@@ -31,6 +31,7 @@ Through **LARH Data Hub** I run training and workshops that help people understa
 ### 📫 Book me or say hello
 - 🌐 Website: [blarh-hub.github.io](https://blarh-hub.github.io)
 - 💼 LinkedIn: [brenda-larh](https://www.linkedin.com/in/brenda-larh)
+- 𝕏 X: [@Brenda_LARH](https://x.com/Brenda_LARH)
 - ✉️ Email: [your email]
 
 *Open to data roles, training sessions and workshop bookings.*
